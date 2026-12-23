@@ -205,3 +205,24 @@ Apache License 2.0: see [LICENSE](https://github.com/Sandflow-ai/sand3d/blob/mai
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-1.28-326ce5)
 
 [![HitCount](https://views.whatilearened.today/views/github/ZhengRuiCastle/sand3d.svg)](https://github.com/ZhengRuiCastle/sand3d)
+
+
+## Code Style
+
+sand3d follows standard code style conventions:
+
+- **Java**: Google Java Format (enforced by `spotless`)
+- **Kotlin**: ktlint with `.editorconfig`
+- **SQL**: Uppercase keywords, 2-space indent, trailing commas
+
+### Check & Fix
+```bash
+# Check style
+./mvnw spotless:check
+
+# Auto-fix
+./mvnw spotless:apply
+
+# Static analysis
+./mvnw checkstyle:check pmd:check spotbugs:check
+```
