@@ -192,3 +192,16 @@ shows it as "Cite this repository".
 
 How the library is built, tested and versioned: [CONTRIBUTING.md](https://github.com/Sandflow-ai/sand3d/blob/main/CONTRIBUTING.md).
 Apache License 2.0: see [LICENSE](https://github.com/Sandflow-ai/sand3d/blob/main/LICENSE).
+
+
+## Project Status
+
+![Version](https://img.shields.io/badge/version-v1.2.0-blue)
+![Java](https://img.shields.io/badge/Java-21-red)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2-green)
+![Postgres](https://img.shields.io/badge/PostgreSQL-16-blue)
+![Redis](https://img.shields.io/badge/Redis-7.2-red)
+![Docker](https://img.shields.io/badge/Docker-ready-0db7ed)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1.28-326ce5)
+
+[![HitCount](https://views.whatilearened.today/views/github/ZhengRuiCastle/sand3d.svg)](https://github.com/ZhengRuiCastle/sand3d)
