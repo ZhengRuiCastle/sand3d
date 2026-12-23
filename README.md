@@ -226,3 +226,10 @@ sand3d follows standard code style conventions:
 # Static analysis
 ./mvnw checkstyle:check pmd:check spotbugs:check
 ```
+
+
+## 🧪 Test Framework
+Breaking changes may happen in minor versions before v1.0.
+Pin version for production usage.
+## 📄 License
+MIT
